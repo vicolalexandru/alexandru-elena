@@ -72,13 +72,9 @@ export const translations: Record<string, { en: string; ro: string }> = {
     en: "Full name",
     ro: "Nume complet",
   },
-  "rsvp.email": {
-    en: "Email address",
-    ro: "Adresă de email",
-  },
   "rsvp.phone": {
-    en: "Phone number",
-    ro: "Număr de telefon",
+    en: "Phone number / WhatsAp",
+    ro: "Număr de telefon / WhatsApp",
   },
   "rsvp.attending": {
     en: "Will you be attending?",
@@ -297,7 +293,7 @@ export const translations: Record<string, { en: string; ro: string }> = {
   },
   "gifts.accommodation": {
     en: "For accommodation, you can book a hotel room at Lago Event Park or at other hotels in Chișinău.",
-    ro: "Pentru cazare, e posibil de închiriat o cameră de hotel la Lago Event Park sau la alte hotele din Chișinău.",
+    ro: "Pentru cazare, e posibil de închiriat o cameră de hotel la Lago Event Park sau la alte hoteluri din Chișinău.",
   },
 
   // ==================== DressCode ====================

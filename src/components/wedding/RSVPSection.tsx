@@ -19,7 +19,6 @@ const RSVPSection = () => {
 
   const [formData, setFormData] = useState({
     name: "",
-    email: "",
     phone: "",
     attending: "",
     numberOfGuests: "1",
@@ -43,7 +42,6 @@ const RSVPSection = () => {
       const ages = formData.childAges.slice(0, childCount);
       const body = new FormData();
       body.append("name", formData.name);
-      body.append("email", formData.email);
       body.append("phone", formData.phone);
       body.append("attending", formData.attending);
       body.append("numberOfGuests", formData.attending === "yes" ? formData.numberOfGuests : "0");
@@ -67,7 +65,6 @@ const RSVPSection = () => {
       });
       setFormData({
         name: "",
-        email: "",
         phone: "",
         attending: "",
         numberOfGuests: "1",
@@ -134,24 +131,6 @@ const RSVPSection = () => {
               name="name"
               required
               value={formData.name}
-              onChange={handleChange}
-              className="form-field"
-            />
-          </div>
-
-          <div>
-            <label
-              htmlFor="email"
-              className="form-label"
-            >
-              {t("rsvp.email")}
-            </label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              required
-              value={formData.email}
               onChange={handleChange}
               className="form-field"
             />
